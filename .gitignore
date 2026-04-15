@@ -1,0 +1,24 @@
+.codex
+
+# Python environments and caches
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# JavaScript build/dependency output
+node_modules/
+
+# Deployment/build artifacts
+.vercel/
+dist/
+build/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db

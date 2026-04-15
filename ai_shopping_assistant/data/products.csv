@@ -1,0 +1,5 @@
+id,name,price,image_path,url,category
+1,Nike Running Shoes,3499,data/images/shoe1.jpg,https://example.com/shoe1,shoes
+2,Adidas Sneakers,3999,data/images/shoe2.jpg,https://example.com/shoe2,shoes
+3,Apple iPhone 13,49999,data/images/phone1.jpg,https://example.com/phone1,mobile
+...

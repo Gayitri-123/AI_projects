@@ -1,0 +1,23 @@
+services:
+  ai-api:
+    build: ./ai_service
+    env_file: .env
+    ports:
+      - "8008:8008"
+    depends_on:
+      - db
+      - redis
+
+  db:
+    image: postgres:15
+    environment:
+      POSTGRES_USER: ai
+      POSTGRES_PASSWORD: ai
+      POSTGRES_DB: ai
+    ports:
+      - "5434:5432"
+
+  redis:
+    image: redis:7
+    ports:
+      - "6381:6379"

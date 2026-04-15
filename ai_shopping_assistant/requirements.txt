@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+pillow
+numpy
+pandas
+faiss-cpu
+torch
+torchvision
+ftfy
+regex
+tqdm
+clip-by-openai
+streamlit
+python-multipart
+scikit-learn
+transformers
